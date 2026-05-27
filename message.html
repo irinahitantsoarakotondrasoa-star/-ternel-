@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Message ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    padding:0;
+    min-height:100vh;
+    background:url(âme.jpg);
+    font-family:'Poppins',sans-serif;
+    color:white;
+}
+
+.container{
+    width:90%;
+    max-width:800px;
+    padding:40px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    box-shadow:0 0 30px rgba(0,0,0,0.3);
+}
+
+h1{
+    text-align:center;
+    font-size:3rem;
+    margin-bottom:25px;
+}
+
+.message{
+    font-size:1.1rem;
+    line-height:2;
+    text-align:justify;
+    white-space:pre-line;
+}
+
+.signature{
+    text-align:center;
+    margin-top:30px;
+    font-size:1.3rem;
+    font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Pour Mon amour ❤️</h1>
+
+    <div class="message">
+        Mon amour ❤️
+
+Depuis que tu es entrée dans ma vie, beaucoup de choses ont changé. Mes journées sont devenues plus belles, mes sourires plus sincères et mon cœur plus heureux. Tu es cette personne qui arrive à calmer mes pensées rien qu’avec quelques mots, celle qui illumine mes moments sombres et qui donne du sens aux petits détails de ma vie.
+
+J’aime tout chez toi : ta façon de parler, de rire, de me regarder, même tes petites habitudes que personne ne remarque vraiment. Avec toi, je me sens à ma place, aimée et comprise. Peu importe la distance, les disputes ou les difficultés, mon cœur choisira toujours le tien.
+
+Merci d’être patiente avec moi, de supporter mes humeurs, mes défauts et mes moments compliqués. Merci de rester malgré tout. Tu es devenue mon refuge, mon bonheur et la plus belle partie de ma vie.
+
+Je veux encore partager énormément de souvenirs avec toi : des fous rires, des conversations tard la nuit, des photos, des voyages, des moments simples mais précieux. Je veux continuer à construire notre histoire jour après jour, parce qu’à tes côtés, même les choses ordinaires deviennent extraordinaires.
+
+Sache juste une chose : quoi qu’il arrive, tu auras toujours une place spéciale dans mon cœur. Je t’aime aujourd’hui, demain et encore plus avec le temps 💕✨
+    </div>
+
+    <div class="signature">
+        Je t’aime 💕
+    </div>
+
+    <button onclick="alert('Miara Miary de miara Tafita, hifampitantana de mifanarina ho porofo @izay zanantsika hoe hay mbola misy ny fitiavana Marina ❤️')">
+        <h3>Clique ici ✨</h3>
+    </button>
+
+</div>
+
+<script>
+
+function createHeart(){
+
+    const heart = document.createElement('div');
+
+    heart.classList.add('heart');
+
+    heart.innerHTML = '❤';
+
+    heart.style.left = Math.random() * 100 + 'vw';
+
+    heart.style.fontSize = Math.random() * 20 + 15 + 'px';
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },6000);
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>

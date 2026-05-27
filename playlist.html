@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notre Playlist 🎵</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(to bottom right,#2b1d1d,#5c3b3b,#a67c7c);
+    color:white;
+    min-height:100vh;
+    padding:40px;
+}
+
+.container{
+    max-width:800px;
+    margin:auto;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:15px;
+    font-size:3rem;
+}
+
+.subtitle{
+    text-align:center;
+    margin-bottom:35px;
+    opacity:0.8;
+}
+
+.song{
+    background:rgba(255,255,255,0.07);
+    padding:20px;
+    border-radius:20px;
+    margin-bottom:20px;
+    transition:0.3s;
+}
+
+.song:hover{
+    transform:scale(1.02);
+}
+
+.song h2{
+    margin-bottom:8px;
+}
+
+.song p{
+    opacity:0.8;
+    margin-bottom:15px;
+}
+
+audio{
+    width:100%;
+}
+
+.back{
+    text-align:center;
+    margin-top:30px;
+}
+
+.back a{
+    text-decoration:none;
+    color:#5c3b3b;
+    background:white;
+    padding:12px 25px;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.back a:hover{
+    background:#ffd6d6;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Notre Playlist 🎵</h1>
+
+    <p class="subtitle">
+        Les chansons qui racontent notre histoire ❤️
+    </p>
+
+    <div class="song">
+        <h2>Voady </h2>
+        <p>Epistolier 💕</p>
+
+        <audio controls>
+            <source src="music1.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div class="song">
+        <h2>Mamy</h2>
+        <p>Ljo ✨</p>
+
+        <audio controls>
+            <source src="music2.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div class="song">
+        <h2>Nothings Gonna change my love for you </h2>
+        <p> George Benson💞 </p>
+
+        <audio controls>
+            <source src="music3.mp3" type="audio/mpeg">
+                </audio>
+                </div>
+                <div class="song">
+        <h2>Malalako indrindra</h2>
+        <p>Epistolier 😘 </p>
+
+        <audio controls>
+            <source src="music4.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+    <div class="song">
+        <h2>Tsisy mihotra Anao 🥺 </h2>
+        <p>Taa tense</p>
+
+        <audio controls>
+            <source src="music5.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+    <div class="song">
+        <h2>Toky 🥰 </h2>
+        <p>Kim jah</p>
+        <audio controls>
+            <source src="music6.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div class="back">
+        <a href="index.html">⬅ Retour à l'accueil</a>
+    </div>
+
+</div>
+
+</body>
+</html>

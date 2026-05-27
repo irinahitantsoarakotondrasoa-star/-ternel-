@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notre Monde ❤️</title>
+
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:auto;
+    background:linear-gradient(to bottom right,#2b1d1d,#5c3b3b,#a67c7c);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:auto;
+    color:white;
+}
+
+.container{
+    text-align:center;
+    padding:40px;
+    backdrop-filter:blur(5px);
+    background:rgba(255,255,255,0.08);
+    border-radius:25px;
+    box-shadow:0 0 30px rgba(0,0,0,0.3);
+    width:100%;
+    max-width:600px;
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:5px;
+}
+
+.subtitle{
+    font-size:1.1rem;
+    opacity:0.9;
+    margin-bottom:25px;
+}
+
+.love-message{
+    font-size:1rem;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    color:#5c3b3b;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+    background:#ffd6d6;
+}
+
+.heart{
+    position:absolute;
+    color:rgba(255,255,255,0.4);
+    animation:float 6s linear infinite;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100vh) scale(0);
+    }
+    100%{
+        transform:translateY(-10vh) scale(1.5);
+    }
+    }
+    fieldset{
+    background-image:url("amour.jpg");
+    background-size:cover;
+    background-position:center;
+
+    border-radius:30px;
+
+    margin:30px;
+
+    padding:40px;
+
+    border:none;
+
+    text-align:center;
+
+    color:white;
+
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+fieldset h1{
+    font-size:3rem;
+
+    line-height:1.5;
+
+    text-shadow:0 0 10px rgba(0,0,0,0.5);
+} 
+h3{
+    margin:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <fieldset>
+    <h3>𝕹𝖏𝖎𝖛𝖆𝖍𝖆𝖗𝖎𝖘𝖔𝖓 𝕿𝖘𝖎𝖑𝖆𝖛𝖎𝖓𝖆 𝕳𝖎𝖑𝖆𝖗𝖎𝖔𝖓</h3>
+    💍 
+    <h3>𝕽𝖆𝖐𝖔𝖙𝖔𝖓𝖉𝖗𝖆𝖘𝖔𝖆 𝕹𝖏𝖆𝖗𝖆 𝕹𝖞 𝕬𝖗𝖊𝖓𝖆 𝕴𝖗𝖎𝖓𝖆𝖍𝖎𝖙𝖆𝖓𝖙𝖘𝖔𝖆 </h3>
+    </fieldset>
+    
+
+    <p class="subtitle">
+        <br>
+        Bienvenue dans notre petit monde rempli d’amour ✨
+    </p>
+
+    <div class="love-message">
+        Chaque moment passé avec toi devient un souvenir précieux.
+        Peu importe le temps, mon cœur choisira toujours le tien 💕
+    </div>
+
+    <div class="buttons">
+        <a href="galerie.html"><button>📸 Galerie</button></a>
+        <a href="message.html"><button>💌 Messages</button></a>
+        <a href="playlist.html"><button>🎵 Playlist</button></a>
+        <a href="histoire.html"><button>❤️ Notre histoire</button></a>
+        <a href="merci.html"><button>💖 Mon Amour 😍 </button></a>
+        <a href="souv.html"><button>🤗Animation </button></a>
+    </div>
+</div>
+
+<script>
+function createHeart(){
+    const heart = document.createElement('div');
+    heart.classList.add('heart');
+    heart.innerHTML = '❤';
+
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.fontSize = Math.random() * 20 + 15 + 'px';
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },6000);
+}
+
+setInterval(createHeart,300);
+</script>
+
+</body>
+</html>
